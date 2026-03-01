@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>تعلّم الإنجليزية</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      font-family: Tahoma, Arial, sans-serif;
+      margin: 0;
+      background: #f5f5f5;
+    }
+    header {
+      background: #1e88e5;
+      color: #fff;
+      padding: 15px 20px;
+      text-align: center;
+    }
+    nav {
+      background: #1565c0;
+      color: #fff;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    nav a {
+      color: #fff;
+      padding: 10px 15px;
+      text-decoration: none;
+      font-size: 14px;
+    }
+    nav a:hover {
+      background: #0d47a1;
+    }
+    .container {
+      max-width: 1100px;
+      margin: 20px auto;
+      padding: 0 10px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 6px;
+      padding: 15px 20px;
+      margin-bottom: 15px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+    }
+    .card h2 {
+      margin-top: 0;
+      font-size: 20px;
+      color: #333;
+    }
+    .card h3 {
+      margin-top: 10px;
+      font-size: 17px;
+      color: #444;
+    }
+    .lesson-item {
+      margin: 8px 0;
+      padding: 8px;
+      border-radius: 4px;
+      background: #e3f2fd;
+    }
+    .en {
+      font-weight: bold;
+      color: #1e88e5;
+    }
+    .ar {
+      color: #555;
+    }
+    .tag {
+      display: inline-block;
+      font-size: 11px;
+      padding: 2px 6px;
+      border-radius: 3px;
+      background: #eee;
+      margin-left: 5px;
+    }
+    footer {
+      text-align: center;
+      font-size: 13px;
+      padding: 15px;
+      color: #777;
+    }
+    /* استجابة للجوال */
+    @media (max-width: 600px) {
+      nav a {
+        flex: 1 1 50%;
+        text-align: center;
+        border-top: 1px solid rgba(255,255,255,0.1);
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>منصّة تعلّم الإنجليزية</h1>
+  <p>دروس بسيطة للمبتدئين باللغة العربية والإنجليزية</p>
+</header>
+
+<nav>
+  <a href="#alphabet">الحروف</a>
+  <a href="#basic-words">كلمات أساسية</a>
+  <a href="#phrases">جمل شائعة</a>
+  <a href="#grammar">قواعد</a>
+  <a href="#practice">تمارين</a>
+</nav>
+
+<div class="container">
+
+  <!-- قسم الحروف -->
+  <section id="alphabet" class="card">
+    <h2>١. الحروف الإنجليزية (Alphabet)</h2>
+    <p>ابدأ بتعرّف الحروف مع النطق التقريبي بالعربية.</p>
+    <div class="lesson-item">
+      <span class="en">A a</span> – <span class="ar">إي</span>
+    </div>
+    <div class="lesson-item">
+      <span class="en">B b</span> – <span class="ar">بي</span>
+    </div>
+    <div class="lesson-item">
+      <span class="en">C c</span> – <span class="ar">سي</span>
+    </div>
+    <div class="lesson-item">
+      <span class="en">D d</span> – <span class="ar">دي</span>
+    </div>
+    <p>يمكنك لاحقًا إضافة جدول كامل لجميع الحروف مع ملف صوتي لكل حرف.</p>
+  </section>
+
+  <!-- قسم الكلمات الأساسية -->
+  <section id="basic-words" class="card">
+    <h2>٢. كلمات أساسية للمبتدئين</h2>
+    <h3>أيام الأسبوع</h3>
+    <div class="lesson-item">
+      <span class="en">Monday</span> – <span class="ar">الإثنين</span>
+    </div>
+    <div class="lesson-item">
+      <span class="en">Tuesday</span> – <span class="ar">الثلاثاء</span>
+    </div>
+    <div class="lesson-item">
+      <span class="en">Friday</span> – <span class="ar">الجمعة</span>
+    </div>
+
+    <h3>أرقام من 1 إلى 5</h3>
+    <div class="lesson-item">
+      <span class="en">One</span> – <span class="ar">واحد</span>
+    </div>
+    <div class="lesson-item">
+      <span class="en">Two</span> – <span class="ar">اثنان</span>
+    </div>
+    <div class="lesson-item">
+      <span class="en">Three</span> – <span class="ar">ثلاثة</span>
+    </div>
+    <div class="lesson-item">
+      <span class="en">Four</span> – <span class="ar">أربعة</span>
+    </div>
+    <div class="lesson-item">
+      <span class="en">Five</span> – <span class="ar">خمسة</span>
+    </div>
+  </section>
+
+  <!-- قسم الجمل الشائعة -->
+  <section id="phrases" class="card">
+    <h2>٣. جمل يومية شائعة</h2>
+    <div class="lesson-item">
+      <span class="en">Hello</span> – <span class="ar">مرحبًا</span>
+      <span class="tag">تحية</span>
+    </div>
+    <div class="lesson-item">
+      <span class="en">How are you?</span> – <span class="ar">كيف حالك؟</span>
+      <span class="tag">محادثة</span>
+    </div>
+    <div class="lesson-item">
+      <span class="en">Thank you</span> – <span class="ar">شكرًا لك</span>
+      <span class="tag">أدب</span>
+    </div>
+    <div class="lesson-item">
+      <span class="en">I am fine.</span> – <span class="ar">أنا بخير.</span>
+    </div>
+    <div class="lesson-item">
+      <span class="en">See you later.</span> – <span class="ar">أراك لاحقًا.</span>
+    </div>
+  </section>
+
+  <!-- قسم القواعد -->
+  <section id="grammar" class="card">
+    <h2>٤. قواعد بسيطة (Basic Grammar)</h2>
+    <h3>ضمائر الفاعل</h3>
+    <div class="lesson-item">
+      <span class="en">I</span> – <span class="ar">أنا</span>
+    </div>
+    <div class="lesson-item">
+      <span class="en">You</span> – <span class="ar">أنتَ / أنتِ</span>
+    </div>
+    <div class="lesson-item">
+      <span class="en">He</span> – <span class="ar">هو</span> ،
+      <span class="en">She</span> – <span class="ar">هي</span>
+    </div>
+    <div class="lesson-item">
+      <span class="en">We</span> – <span class="ar">نحن</span> ،
+      <span class="en">They</span> – <span class="ar">هم / هن</span>
+    </div>
+
+    <h3>تركيب جملة بسيطة</h3>
+    <p>
+      القاعدة: <span class="en">Subject + Verb + Object</span><br>
+      مثال: <span class="en">I eat apples.</span> – <span class="ar">أنا آكل التفاح.</span>
+    </p>
+  </section>
+
+  <!-- قسم التمارين البسيطة -->
+  <section id="practice" class="card">
+    <h2>٥. تمارين بسيطة</h2>
+    <p>حاول أن تترجم الجمل التالية إلى الإنجليزية:</p>
+    <ol>
+      <li>أنا طالب.</li>
+      <li>أنا أحب اللغة الإنجليزية.</li>
+      <li>أراك غدًا.</li>
+    </ol>
+    <p>إجابات مقترحة (اخفِها أولًا عن الطالب):</p>
+    <ul>
+      <li><span class="en">I am a student.</span></li>
+      <li><span class="en">I like English.</span></li>
+      <li><span class="en">See you tomorrow.</span></li>
+    </ul>
+  </section>
+
+</div>
+
+<footer>
+  &copy; 2026 موقع تعلّم الإنجليزية – نسخة تجريبية بسيطة
+</footer>
+
+</body>
+</html>
